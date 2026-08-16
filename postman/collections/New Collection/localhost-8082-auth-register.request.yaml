@@ -1,0 +1,19 @@
+$kind: http-request
+name: localhost:8082/auth/register
+description: ""
+url: localhost:8082/auth/register
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Srushti\",\r
+
+    \    \"email\": \"srushti2@gmail.com\",\r
+
+    \    \"password\": \"srushti123\",\r
+
+    \    \"role\": \"CANDIDATE\"\r
+
+    }"
+order: 4503485511366368

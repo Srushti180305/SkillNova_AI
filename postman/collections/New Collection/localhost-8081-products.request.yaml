@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:8081/products
+description: ""
+url: localhost:8081/products
+method: POST
+body:
+  type: json
+  content: ""
+order: 4487952849594463

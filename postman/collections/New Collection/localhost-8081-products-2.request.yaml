@@ -1,0 +1,14 @@
+$kind: http-request
+name: localhost:8081/products
+description: ""
+url: localhost:8081/products/id
+method: GET
+body:
+  type: json
+  content: "{\r\n    \"id\":2\r\n}"
+auth:
+  type: basic
+  credentials:
+    username: user
+    password: b6f6b7ea-675c-4223-b148-d90a887b3bd3
+order: 4499585212523714

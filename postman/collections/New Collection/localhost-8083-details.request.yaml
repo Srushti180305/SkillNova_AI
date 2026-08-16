@@ -1,0 +1,21 @@
+$kind: http-request
+name: localhost:8083/details
+description: ""
+url: localhost:8083/details
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"Kushi\",\r
+
+    \    \"accountNumber\":\"5267886457\",\r
+
+    \    \"accountType\": \"current\",\r
+
+    \    \"balance\": 6000.0,\r
+
+    \    \"branch\": \"sbi3252717\"\r
+
+    }"
+order: 4503189297661268

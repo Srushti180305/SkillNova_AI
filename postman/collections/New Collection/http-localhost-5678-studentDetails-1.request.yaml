@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5678/studentDetails/1
+description: ""
+url: http://localhost:5678/studentDetails/1
+method: GET
+order: 4500717708010031

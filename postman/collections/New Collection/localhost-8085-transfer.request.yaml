@@ -1,0 +1,16 @@
+$kind: http-request
+name: localhost:8085/transfer
+description: ""
+url: localhost:8085/transfer
+method: POST
+headers:
+  X-CSRF-TOKEN: dxFyPr6b_dRnaYjGJc2T8ZlveeNOxAInxQpaFjQw3mHhFDSqTnMRC9uon7BKWu3_HOCnx_1cVIIvojEKoT5vJVEG5gWFJVCb
+body:
+  type: json
+  content: ""
+auth:
+  type: basic
+  credentials:
+    username: user
+    password: user@123
+order: 4503124806317562

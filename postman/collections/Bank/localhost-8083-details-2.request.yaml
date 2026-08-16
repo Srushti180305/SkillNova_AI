@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:8083/details
+description: ""
+url: localhost:8083/details
+method: GET
+body:
+  type: json
+  content: ""
+order: 1508171418526617

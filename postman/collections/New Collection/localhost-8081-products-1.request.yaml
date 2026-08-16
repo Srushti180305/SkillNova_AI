@@ -1,0 +1,17 @@
+$kind: http-request
+name: localhost:8081/products
+description: ""
+url: localhost:8081/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"Bag\",\r
+
+    \    \"price\":\"6000.99\",\r
+
+    \    \"quantity\":\"1000\"\r
+
+    }"
+order: 4496857196290369

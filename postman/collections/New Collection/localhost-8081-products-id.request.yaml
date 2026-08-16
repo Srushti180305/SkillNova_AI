@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:8081/products/id
+description: ""
+url: localhost:8081/products/id
+method: DELETE
+body:
+  type: json
+  content: "{\r\n    \"id\":3\r\n}"
+order: 113076020483189

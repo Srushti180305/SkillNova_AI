@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:8083/details
+description: ""
+url: localhost:8083/details/id
+method: GET
+body:
+  type: json
+  content: "{\r\n    \"id\":5\r\n}"
+order: 1784209933671

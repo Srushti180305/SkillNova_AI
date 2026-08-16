@@ -1,0 +1,27 @@
+$kind: http-request
+name: http://localhost:8087/books/1
+description: ""
+url: http://localhost:8087/books/1
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 102,\r
+
+    \  \"name\": \"Priya Sharma\",\r
+
+    \  \"email\": \"priya.sharma@example.com\",\r
+
+    \  \"mobileno\": 6123456789,\r
+
+    \  \"source\":\"Belgaum\",\r
+
+    \  \"destination\": \"Goa\",\r
+
+    \  \"date\": \"2026-08-15\",\r
+
+    \  \"time\": \"09:00\"\r
+
+    }"
+order: 4502808862439861
